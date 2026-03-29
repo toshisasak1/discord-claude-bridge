@@ -1,0 +1,25 @@
+{
+  "name": "discord-claude-bridge",
+  "version": "1.0.0",
+  "description": "Bridge Discord messages to Claude Code CLI — chat with Claude from your phone",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "keywords": [
+    "discord",
+    "claude",
+    "claude-code",
+    "bridge",
+    "bot",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
